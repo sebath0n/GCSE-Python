@@ -1,0 +1,6 @@
+#Relational/Comparison Operator challenge1
+#Run the code, it returns "False"
+#Change the operator so that...
+#.."True" is displayed
+
+print(10 > 5)
